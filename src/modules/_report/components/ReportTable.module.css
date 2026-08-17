@@ -1,0 +1,21 @@
+.tableWrap {
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.report thead th[colspan] {
+  background: #e3e8f0;
+}
+
+.report tbody tr:first-child td {
+  background: #eef4ff;
+  font-weight: 600;
+}
+
+.remaining {
+  font-weight: 600;
+}
+
+.dateCell {
+  color: var(--muted);
+}
