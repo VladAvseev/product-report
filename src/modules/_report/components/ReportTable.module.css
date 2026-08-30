@@ -1,6 +1,19 @@
 .tableWrap {
-  overflow-x: auto;
+  overflow: auto;
   border-radius: 8px;
+  max-height: calc(100vh - 160px);
+}
+
+.report thead tr:first-child th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+
+.report thead tr:nth-child(2) th {
+  position: sticky;
+  top: 37px;
+  z-index: 3;
 }
 
 .report thead th[colspan] {
