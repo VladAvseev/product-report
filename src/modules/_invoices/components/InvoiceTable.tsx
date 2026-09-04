@@ -26,7 +26,7 @@ export const InvoiceTable = () => {
 
   const products = db?.products ?? [];
   const productIds = products.map((product) => product.id);
-  const invoices = sortInvoices(db?.invoices ?? []);
+  const invoices = sortInvoices(db?.invoices ?? []).reverse();
 
   const startEdit = (invoice: Invoice) => {
     setEditingId(invoice.id);
